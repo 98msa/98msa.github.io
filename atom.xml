@@ -17,13 +17,13 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
-    <title>我的第一篇Hexo博客文章</title>
+    <title>给小毛写的教程</title>
     <link href="https://www.msaer.cn/posts/9daba997.html"/>
     <id>https://www.msaer.cn/posts/9daba997.html</id>
     <published>2024-08-09T10:19:03.000Z</published>
     <updated>2024-06-23T14:00:00.000Z</updated>
     
-    <content type="html"><![CDATA[<p>123456366666</p>]]></content>
+    <content type="html"><![CDATA[<h1>1 外设推荐</h1><h2 id="1-1-键盘">1.1 键盘</h2><p>关注点如下: 热插拔 轴体 三模or单模 是否有小键盘</p><p>1.VGN N75</p><p><img src="https://pic.imgdb.cn/item/6664409a5e6d1bfa058dbb47.png" alt="VGN75"></p><p>2.黑峡谷M4</p><p><img src="https://pic.imgdb.cn/item/6664418c5e6d1bfa058e9f7e.png" alt="黑峡谷M4"></p><p>3.RK98</p><p>目前用的</p><h2 id="1-2-鼠标">1.2 鼠标</h2><p>关注点如下: 是否无线 摸具是否合适 重量 扩展键 延迟 续航</p><p>有线推荐 罗技G502</p><p>无线推荐罗技G304</p><h2 id="1-3-显示器">1.3 显示器</h2><p>关注 分辨率 帧率 尺寸</p><p>宿舍推荐买 24寸2k</p><p>推荐HKC或者KTC等</p><h1>2 验机</h1><ul><li>用图吧工具箱 验机  <a href="https://www.tbtool.cn/">图吧工具箱 - 最纯净的硬件工具箱 (tbtool.cn)</a></li></ul><h1>3 下载软件</h1><p>不要下载360任何相关软件</p><ul><li>浏览器使用自带的edge或者谷歌 并安装插件和脚本 （去广告插件 wetab）</li></ul><p><a href="https://greasyfork.org/zh-CN/scripts">用户脚本 (greasyfork.org)</a></p><ul><li>clas</li><li>笔记软件 语雀 <a href="https://www.yuque.com/download">下载 · 语雀 (yuque.com)</a></li><li>下载软件 IDM 或者用ndm <a href="https://snrstudio.github.io/pages/C-6.html">https://www.neatdownloadmanager.com </a></li><li>视频播放器 Potplayer <a href="https://potplayer.tv/?lang=zh_CN">https://potplayer.tv/?lang=zh_CN</a></li><li>截图软件snipaste  <a href="https://zh.snipaste.com/">Snipaste - 截图 + 贴图</a></li><li>搜索软件Listary <a href="https://www.listary.com/">Listary – Free File Search Tool &amp; App Launcher</a></li><li>解压软件bandzip  <a href="https://www.bandisoft.com/bandizip/">Windows 版本的 Bandizip · 业内领先的压缩文件解决方案 (bandisoft.com)</a></li><li>火绒安全软件 <a href="https://www.huorong.cn/">火绒安全 (huorong.cn)</a></li><li>qq 微信  <a href="https://im.qq.com/pcqq/index.shtml">QQ Windows版-轻松做自己</a>   <a href="https://weixin.qq.com/">微信，是一个生活方式 (qq.com)</a></li><li>steam <a href="https://store.steampowered.com/about/">Steam — 高质量游戏平台 (steampowered.com)</a></li><li>todesk <a href="https://www.todesk.com/">ToDesk远程桌面软件-免费安全流畅的远程连接电脑手机</a></li><li>壁纸软件wallpaper</li></ul><h1>4 推荐网站</h1><p><a href="https://bbs.3dmgame.com/forum.php">【新提醒】单机游戏_单机游戏下载_3DMGAME_中国单机游戏论坛 - Powered by Discuz!</a></p><p><a href="https://poe.com/sage">https://poe.com/sage</a></p><p><a href="https://pan.funletu.com/#/">首页 | 趣盘搜-Funletu出品</a></p><p><a href="https://chat18.aichatos.xyz/#/chat/1712967884909">AIchatOS</a></p><p><a href="https://www.ppxdm.com/?1234">PPXDM动漫视频网-海量高清动漫在线观看ଘ(੭ˊᵕˋ)੭.♡pP~</a></p><h1>5 必会快捷键</h1><p>复制 CTRL + C</p><p>粘贴 CTRL + V</p><p>剪切 CTRL + X</p><p>切换页面 Alt+Tab</p><p>回到桌面Win + D</p><p>全选CTRL +A</p><p>截图F1</p><p>贴图F3</p><p>cmd命令行 Win + R</p><p>任务管理器 CTRL +Alt + Del</p>]]></content>
     
     
     <summary type="html">🥧本文汇总Markdown格式以及外挂标签在网页端的渲染效果，可作为文档进行查询</summary>
